@@ -1,0 +1,4 @@
+- insert:
+    - id: saved-answers
+      name: dsh-saved-answers
+      config: {}

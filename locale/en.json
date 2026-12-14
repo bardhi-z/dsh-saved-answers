@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Saved answers",
+    "description": "Select a piece of text in a conversation and click Save to add it to your collection; grouped automatically by workspace and session, searchable, and exportable as Markdown.",
+    "detail": "docs/DETAIL.md"
+  }
+}

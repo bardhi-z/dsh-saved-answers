@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "收藏板",
+    "description": "在对话里划选一段文字，点一下「收藏」就存进收藏板；按工作区和会话自动分组，能搜索、能导出 Markdown。",
+    "detail": "docs/DETAIL.md"
+  }
+}

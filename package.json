@@ -1,0 +1,33 @@
+{
+  "name": "dsh-saved-answers",
+  "version": "0.1.14",
+  "description": "DeepSeek Harness 插件：划选收藏助手回复片段，按工作区和会话自动分组，支持搜索、日期筛选与 Markdown 导出。",
+  "license": "MIT",
+  "author": "bardhi_z",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bardhi-z/dsh-saved-answers.git"
+  },
+  "homepage": "https://github.com/bardhi-z/dsh-saved-answers#readme",
+  "bugs": {
+    "url": "https://github.com/bardhi-z/dsh-saved-answers/issues"
+  },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "saved-answers", "bookmarks", "收藏板"],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "lib", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
