@@ -18,7 +18,7 @@ window.__ModuleLoader__.load({
     const React = require('react')
     const h = React.createElement || React.h
     const { useState, useEffect, useLayoutEffect, useRef, useMemo, useCallback } = React
-    try { console.log('[dsh-saved-answers] client module loaded v0.1.14') } catch {}
+    try { console.log('[dsh-saved-answers] client module loaded v0.1.15') } catch {}
 
     // ---------- 模块级 ctx 引用（apply 时填充，供胶囊组件与面板用） ----------
     let ctx = null
