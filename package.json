@@ -1,6 +1,6 @@
 {
   "name": "dsh-saved-answers",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "description": "DeepSeek Harness 插件：划选收藏助手回复片段，按工作区和会话自动分组，支持搜索、日期筛选与 Markdown 导出。",
   "license": "MIT",
   "author": "bardhi_z",
@@ -15,6 +15,7 @@
   "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "saved-answers", "bookmarks", "收藏板"],
   "type": "module",
   "main": "./index.js",
+  "engines": { "dsh": "^0.3.0-rc.2" },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
